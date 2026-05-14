@@ -1,0 +1,19 @@
+<h2>User Login</h2>
+
+<form (ngSubmit)="loginUser()">
+  <label>Email:</label>
+  <input type="email" [(ngModel)]="email" name="email" />
+
+  <br /><br />
+
+  <label>Password:</label>
+  <input type="password" [(ngModel)]="password" name="password" />
+
+  <br /><br />
+
+  <button type="submit">Login</button>
+</form>
+
+<br />
+
+<a routerLink="/">New User? Register</a>
